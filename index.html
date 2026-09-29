@@ -131,6 +131,17 @@ footer{background:var(--ink); color:rgba(250,246,236,0.55);}
 .footer-links a:hover{color:var(--chalk);}
 .footer-note{font-family:'Space Mono', monospace; font-size:10px; letter-spacing:0.05em; padding:16px 32px 32px; max-width:1120px; margin:0 auto; color:rgba(250,246,236,0.3);}
 @media (prefers-reduced-motion: reduce){ .ball-anim, .arrow-pulse{animation:none !important;} }
+
+/* Customer reviews. Deliberately NOT marked up with Review or AggregateRating
+   schema: since 2019 Google treats reviews a business publishes about itself
+   as self-serving and won't show stars for them, so the markup would buy
+   nothing and risks looking misleading. These exist to convince a person
+   reading the page; the star rating lives where it counts, on the Google
+   listing. */
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:28px;}
+.review-card{margin:0;padding:24px;background:var(--chalk);border:2px solid rgba(23,20,18,0.12);border-radius:6px;border-left:4px solid var(--red);}
+.review-card blockquote{margin:0;font-size:16px;line-height:1.6;}
+.review-card figcaption{margin-top:14px;font-size:13px;letter-spacing:0.04em;text-transform:uppercase;color:rgba(23,20,18,0.55);}
 </style>
 <script type="application/ld+json">
 {
@@ -457,7 +468,30 @@ footer{background:var(--ink); color:rgba(250,246,236,0.55);}
   </div>
 </section>
 
-<section class="visit" id="visit">
+<section class="section" id="reviews">
+      <div class="section-eyebrow">What bowlers say</div>
+      <h2 class="section-title">5.0 stars,<br>24 Google reviews.</h2>
+      <p class="section-desc">Every one of them from someone who walked into the shop.</p>
+      <div class="review-grid">
+        <figure class="review-card">
+          <blockquote>&ldquo;Matt, the shop owner, is a former professional bowler. He shared his knowledge and was awesome to ask questions to an actual pro. He helped me pick the right ball for my skill level, then drilled to my hand.&rdquo;</blockquote>
+          <figcaption>&mdash; I feel like I have a “bowling guy”</figcaption>
+        </figure>
+        <figure class="review-card">
+          <blockquote>&ldquo;He takes the time to see how you roll, what kind of reactions you want, and explains it all in a way you can understand.&rdquo;</blockquote>
+          <figcaption>&mdash; Matt has drilled most of my balls</figcaption>
+        </figure>
+        <figure class="review-card">
+          <blockquote>&ldquo;He was so knowledgeable and helped me and my boyfriend out so much. They can drill the ball and make sure you are picking out the best option.&rdquo;</blockquote>
+          <figcaption>&mdash; Bought a bowling ball from here and the service was amazing</figcaption>
+        </figure>
+      </div>
+      <p style="margin-top:22px;">
+        <a class="btn btn-outline" href="https://www.google.com/maps/place/?q=place_id:ChIJj9D2dn2NUocRl3LZC09hrdU" target="_blank" rel="noopener">Read all reviews on Google</a>
+      </p>
+    </section>
+
+    <section class="visit" id="visit">
   <div class="wrap">
     <div class="visit-inner">
       <div class="visit-info">
