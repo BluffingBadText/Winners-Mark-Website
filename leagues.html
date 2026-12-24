@@ -83,6 +83,10 @@ a{color:inherit; text-decoration:none;}
 .service-mark{width:0; height:0; border-left:9px solid transparent; border-right:9px solid transparent; border-bottom:16px solid var(--red); margin-bottom:18px;}
 .service-card h3{font-family:'Anton', sans-serif; font-size:19px; text-transform:uppercase; letter-spacing:0.01em; margin-bottom:10px;}
 .service-card p{font-size:14px; line-height:1.6; color:rgba(23,20,18,0.62);}
+.example-tag{display:inline-block; font-family:'Space Mono', monospace; font-size:10px; letter-spacing:0.1em; text-transform:uppercase; background:var(--amber); color:var(--ink); padding:3px 8px; border-radius:2px; margin-bottom:10px;}
+.service-card.is-example{background:rgba(201,150,62,0.07);}
+.service-card.is-example h3{color:rgba(23,20,18,0.62);}
+.example-note{border:1px dashed var(--amber); background:rgba(201,150,62,0.08); padding:12px 16px; margin-bottom:18px; font-size:14px; line-height:1.6;}
 .service-card .price{font-family:'Space Mono', monospace; font-size:13px; color:var(--red); margin-top:12px; display:block;}
 .expert{background:var(--paper);}
 .expert-inner{max-width:1120px; margin:0 auto; padding:0 32px 88px; display:grid; grid-template-columns:0.8fr 1.2fr; gap:56px; align-items:center; border-top:1px solid rgba(23,20,18,0.12); padding-top:88px;}
@@ -249,6 +253,9 @@ footer{background:var(--ink); color:rgba(250,246,236,0.55);}
          Keep "Openings" honest - it is the main reason anyone calls.
          =================================================================== -->
 
+    <!-- Remove this notice when the example listings below are gone. -->
+    <div class="example-note"><strong>Note:</strong> some entries below are marked <span class="example-tag" style="margin:0;">Example listing</span> and are placeholders while we build this page out. Only unmarked listings are confirmed leagues.</div>
+
     <div class="services-grid">
 
       <div class="service-card">
@@ -260,6 +267,36 @@ footer{background:var(--ink); color:rgba(250,246,236,0.55);}
         <strong>Sign up:</strong> at Winners Mark, inside the centre.</p>
         <span class="price">$20 per bowler, per week</span>
       </div>
+
+      <!-- ===================================================================
+           EXAMPLE LISTINGS - PLACEHOLDERS ONLY, NOT REAL LEAGUES.
+           Delete everything between here and "END EXAMPLE LISTINGS" before
+           this page goes public, or replace each one with a confirmed league.
+           =================================================================== -->
+
+      <div class="service-card is-example">
+        <div class="service-mark"></div>
+        <span class="example-tag">Example listing</span>
+        <h3>Tuesday Mixed</h3>
+        <p><strong>Tuesdays, 6:30 PM</strong> &middot; 32 weeks from September<br>
+        Four-bowler teams, two men two women, USBC sanctioned. The long-running competitive night.</p>
+        <p style="margin-top:10px;"><strong>Openings:</strong> subs only.<br>
+        <strong>Contact:</strong> league secretary, through the front desk.</p>
+        <span class="price">$18 per bowler, per week</span>
+      </div>
+
+      <div class="service-card is-example">
+        <div class="service-mark"></div>
+        <span class="example-tag">Example listing</span>
+        <h3>Saturday Juniors</h3>
+        <p><strong>Saturdays, 10:00 AM</strong> &middot; September through April<br>
+        Ages 7&ndash;18, split into age divisions. Coaching included; no experience needed and house balls are fine.</p>
+        <p style="margin-top:10px;"><strong>Openings:</strong> yes, all divisions.<br>
+        <strong>Contact:</strong> front desk.</p>
+        <span class="price">$12 per bowler, per week</span>
+      </div>
+
+      <!-- END EXAMPLE LISTINGS -->
 
     </div>
 
