@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Utah Bowling Leagues | Winners Mark</title>
+<meta name="description" content="A directory of bowling leagues in the Salt Lake valley - night, format, cost, and who to contact. Maintained by Winners Mark pro shop inside Valley Lanes, West Valley City, Utah.">
+<link rel="canonical" href="https://winnersmarkbowling.com/leagues.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Utah Bowling Leagues | Winners Mark">
+<meta property="og:description" content="A directory of bowling leagues in the Salt Lake valley - night, format, cost, and who to contact. Maintained by Winners Mark pro shop inside Valley Lanes, West Valley City, Utah.">
+<meta property="og:url" content="https://winnersmarkbowling.com/leagues.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Utah Bowling Leagues | Winners Mark">
+<meta name="twitter:description" content="A directory of bowling leagues in the Salt Lake valley - night, format, cost, and who to contact. Maintained by Winners Mark pro shop inside Valley Lanes, West Valley City, Utah.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#171412; --ink-2:#211C19; --paper:#F3ECDD; --red:#C41230; --red-deep:#8A0D22;
+  --amber:#C9963E; --chalk:#FAF6EC; --line: rgba(250,246,236,0.14);
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--paper); color:var(--ink); font-family:'Work Sans', sans-serif; -webkit-font-smoothing:antialiased;}
+.display{font-family:'Anton', sans-serif; text-transform:uppercase; letter-spacing:0.01em;}
+.mono{font-family:'Space Mono', monospace;}
+a{color:inherit; text-decoration:none;}
+.wrap{max-width:1120px; margin:0 auto; padding:0 32px;}
+@media (max-width:640px){ .wrap{padding:0 20px;} }
+.topbar{background:var(--ink); color:var(--chalk);}
+.topbar-inner{display:flex; align-items:center; justify-content:space-between; padding:16px 32px; max-width:1120px; margin:0 auto;}
+.brand{display:flex; align-items:center; gap:12px;}
+.brand img{height:44px; width:44px; border-radius:50%; display:block;}
+.brand-text{line-height:1.1;}
+.brand-name{font-family:'Anton', sans-serif; font-size:18px; letter-spacing:0.03em;}
+.brand-sub{font-size:10px; letter-spacing:0.08em; color:rgba(250,246,236,0.55); text-transform:uppercase; margin-top:2px;}
+.nav{display:flex; align-items:center; gap:24px; font-size:13px; letter-spacing:0.03em;}
+.nav a{color:rgba(250,246,236,0.75); transition:color .15s;}
+.nav a:hover, .nav a.active{color:var(--chalk);}
+.nav .call-btn{background:var(--red); color:var(--chalk); padding:10px 18px; font-family:'Space Mono', monospace; font-size:12px; font-weight:700; letter-spacing:0.04em; border-radius:2px;}
+@media (max-width:760px){ .nav a:not(.call-btn){display:none;} }
+.pagehero{background:linear-gradient(180deg, var(--ink) 0%, var(--ink-2) 100%); color:var(--chalk); padding:64px 0 56px;}
+.eyebrow{font-family:'Space Mono', monospace; font-size:12px; letter-spacing:0.12em; color:var(--amber); text-transform:uppercase; display:flex; align-items:center; gap:10px;}
+.eyebrow .dot{width:6px; height:6px; background:var(--amber); border-radius:50%; display:inline-block;}
+.pagehero h1{font-size:clamp(38px,6vw,64px); line-height:0.96; margin:16px 0 14px;}
+.pagehero h1 .accent{color:var(--red);}
+.pagehero p{font-size:16px; line-height:1.6; color:rgba(250,246,236,0.72); max-width:56ch;}
+.hero{position:relative; background:linear-gradient(180deg, var(--ink) 0%, var(--ink-2) 100%); color:var(--chalk); overflow:hidden; padding:76px 0 0;}
+.hero-inner{max-width:1120px; margin:0 auto; padding:0 32px 40px; display:grid; grid-template-columns:1.1fr 0.9fr; gap:40px; align-items:center;}
+@media (max-width:860px){ .hero-inner{grid-template-columns:1fr; padding-bottom:0;} }
+.hero h1{font-size:clamp(46px,7vw,84px); line-height:0.92; margin:18px 0 20px;}
+.hero h1 .accent{color:var(--red);}
+.hero p{font-size:17px; line-height:1.6; color:rgba(250,246,236,0.72); max-width:46ch; margin-bottom:32px;}
+.cta-row{display:flex; gap:14px; flex-wrap:wrap; margin-top:28px;}
+.btn{display:inline-flex; align-items:center; gap:10px; padding:15px 26px; font-size:14px; font-weight:700; letter-spacing:0.03em; border-radius:2px; font-family:'Work Sans', sans-serif;}
+.btn-primary{background:var(--red); color:var(--chalk);}
+.btn-primary:hover{background:var(--red-deep);}
+.btn-secondary{border:1.5px solid rgba(250,246,236,0.35); color:var(--chalk);}
+.btn-secondary:hover{border-color:var(--chalk);}
+.btn-outline{border:1.5px solid rgba(23,20,18,0.25); color:var(--ink);}
+.lane-wrap{position:relative; height:420px;}
+.lane-svg{width:100%; height:100%;}
+.lane-caption{position:absolute; bottom:6px; left:0; right:0; text-align:center; font-family:'Space Mono', monospace; font-size:11px; letter-spacing:0.1em; color:rgba(250,246,236,0.4); text-transform:uppercase;}
+.scoreboard{background:var(--red); color:var(--chalk);}
+.scoreboard-inner{max-width:1120px; margin:0 auto; padding:0 32px; display:grid; grid-template-columns:repeat(3,1fr);}
+.score-cell{padding:22px 20px; border-left:1px solid rgba(250,246,236,0.25); display:flex; align-items:center; gap:14px;}
+.score-cell:first-child{border-left:none;}
+@media (max-width:700px){ .scoreboard-inner{grid-template-columns:1fr;} .score-cell{border-left:none; border-top:1px solid rgba(250,246,236,0.25);} .score-cell:first-child{border-top:none;} }
+.score-icon{width:34px; height:34px; flex:0 0 34px;}
+.score-label{font-family:'Space Mono', monospace; font-size:10px; letter-spacing:0.1em; text-transform:uppercase; color:rgba(250,246,236,0.7);}
+.score-val{font-family:'Space Mono', monospace; font-size:15px; font-weight:700; margin-top:3px;}
+.section{padding:88px 0;}
+.section-head{max-width:640px; margin-bottom:52px;}
+.section-eyebrow{font-family:'Space Mono', monospace; font-size:12px; letter-spacing:0.12em; color:var(--red); text-transform:uppercase; margin-bottom:14px;}
+.section h2{font-size:clamp(32px,4.2vw,48px); line-height:1.02;}
+.section-desc{font-size:16px; color:rgba(23,20,18,0.65); margin-top:16px; max-width:52ch; line-height:1.6;}
+.services-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:1px; background:rgba(23,20,18,0.12); border:1px solid rgba(23,20,18,0.12);}
+@media (max-width:760px){ .services-grid{grid-template-columns:1fr;} }
+.service-card{background:var(--paper); padding:34px 28px; position:relative;}
+.service-mark{width:0; height:0; border-left:9px solid transparent; border-right:9px solid transparent; border-bottom:16px solid var(--red); margin-bottom:18px;}
+.service-card h3{font-family:'Anton', sans-serif; font-size:19px; text-transform:uppercase; letter-spacing:0.01em; margin-bottom:10px;}
+.service-card p{font-size:14px; line-height:1.6; color:rgba(23,20,18,0.62);}
+.service-card .price{font-family:'Space Mono', monospace; font-size:13px; color:var(--red); margin-top:12px; display:block;}
+.expert{background:var(--paper);}
+.expert-inner{max-width:1120px; margin:0 auto; padding:0 32px 88px; display:grid; grid-template-columns:0.8fr 1.2fr; gap:56px; align-items:center; border-top:1px solid rgba(23,20,18,0.12); padding-top:88px;}
+@media (max-width:860px){ .expert-inner{grid-template-columns:1fr; gap:36px;} }
+.expert-photo{aspect-ratio:4/5; background:var(--ink); display:flex; align-items:center; justify-content:center; position:relative; overflow:hidden;}
+.expert-photo svg{width:64px; height:64px; opacity:0.35;}
+.expert-photo-label{position:absolute; bottom:16px; left:16px; right:16px; font-family:'Space Mono', monospace; font-size:10px; letter-spacing:0.08em; text-transform:uppercase; color:rgba(250,246,236,0.4);}
+.expert-name{font-family:'Anton', sans-serif; font-size:clamp(30px,3.6vw,42px); line-height:1.02;}
+.expert-title{font-family:'Space Mono', monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:var(--red); margin:10px 0 20px;}
+.expert-bio{font-size:16px; line-height:1.7; color:rgba(23,20,18,0.68); max-width:56ch;}
+.expert-bio p + p{margin-top:14px;}
+.expert-tags{display:flex; gap:10px; flex-wrap:wrap; margin-top:24px;}
+.expert-tag{font-family:'Space Mono', monospace; font-size:11px; letter-spacing:0.05em; border:1px solid rgba(23,20,18,0.2); padding:7px 12px; color:rgba(23,20,18,0.65);}
+.why{background:var(--ink); color:var(--chalk);}
+.why-inner{max-width:1120px; margin:0 auto; padding:88px 32px; display:grid; grid-template-columns:0.85fr 1.15fr; gap:56px; align-items:start;}
+@media (max-width:860px){ .why-inner{grid-template-columns:1fr; gap:40px;} }
+.why h2{font-size:clamp(30px,4vw,44px); line-height:1.05;}
+.why-list{margin-top:6px;}
+.why-item{display:flex; gap:18px; padding:22px 0; border-top:1px solid var(--line);}
+.why-item:last-child{border-bottom:1px solid var(--line);}
+.why-num{font-family:'Space Mono', monospace; font-size:13px; color:var(--amber); padding-top:2px;}
+.why-item h4{font-size:16px; font-weight:600; margin-bottom:6px;}
+.why-item p{font-size:14px; color:rgba(250,246,236,0.6); line-height:1.6;}
+.faq{padding:88px 0;}
+.faq-item{border-top:1px solid rgba(23,20,18,0.12); padding:26px 0;}
+.faq-item:last-child{border-bottom:1px solid rgba(23,20,18,0.12);}
+.faq-item h3{font-size:17px; font-weight:600; margin-bottom:10px;}
+.faq-item p{font-size:15px; line-height:1.6; color:rgba(23,20,18,0.65);}
+.visit{padding:0 0 96px;}
+.visit-inner{display:grid; grid-template-columns:1fr 1fr; gap:0; border:1px solid rgba(23,20,18,0.15);}
+@media (max-width:860px){ .visit-inner{grid-template-columns:1fr;} }
+.visit-info{padding:48px 44px; background:var(--paper);}
+.visit-info h2{font-size:clamp(28px,3.6vw,38px); margin-bottom:24px; line-height:1.05;}
+.info-row{display:flex; gap:16px; padding:16px 0; border-top:1px solid rgba(23,20,18,0.12);}
+.info-row:first-of-type{border-top:none;}
+.info-icon{width:20px; height:20px; flex:0 0 20px; margin-top:2px;}
+.info-label{font-family:'Space Mono', monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:rgba(23,20,18,0.5); margin-bottom:4px;}
+.info-val{font-size:15px; font-weight:500;}
+.info-val.mono{font-family:'Space Mono', monospace; font-size:14px;}
+.visit-cta{margin-top:30px; display:flex; gap:12px; flex-wrap:wrap;}
+.visit-map{background:repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 46px), var(--ink-2); position:relative; min-height:340px; display:flex; align-items:center; justify-content:center;}
+.map-pin{display:flex; flex-direction:column; align-items:center; gap:10px; color:var(--chalk);}
+.map-pin svg{width:44px; height:44px;}
+.map-pin span{font-family:'Space Mono', monospace; font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:rgba(250,246,236,0.55);}
+footer{background:var(--ink); color:rgba(250,246,236,0.55);}
+.footer-inner{max-width:1120px; margin:0 auto; padding:44px 32px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:18px; border-top:1px solid var(--line);}
+.footer-brand{display:flex; align-items:center; gap:12px;}
+.footer-brand img{height:32px; width:32px; border-radius:50%;}
+.footer-brand-text{font-size:12px; line-height:1.4;}
+.footer-brand-text b{color:var(--chalk); font-weight:600;}
+.footer-links{display:flex; gap:24px; font-size:12px;}
+.footer-links a:hover{color:var(--chalk);}
+.footer-note{font-family:'Space Mono', monospace; font-size:10px; letter-spacing:0.05em; padding:16px 32px 32px; max-width:1120px; margin:0 auto; color:rgba(250,246,236,0.3);}
+@media (prefers-reduced-motion: reduce){ .ball-anim, .arrow-pulse{animation:none !important;} }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportingGoodsStore",
+  "name": "Winners Mark",
+  "alternateName": "Winners Mark Bowling Pro Shop, a dba of High Tech Bowling Pro Shop LLC",
+  "description": "Bowling pro shop inside Valley Lanes in West Valley City, Utah, offering custom ball drilling, resurfacing, grip fitting, and equipment sales. Serving West Valley City, and the greater Salt Lake County area.",
+  "image": "https://winnersmarkbowling.com/assets/winners-mark-logo.png",
+  "url": "https://winnersmarkbowling.com/",
+  "telephone": "+1-801-808-6820",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3951 W 5400 S",
+    "addressLocality": "West Valley City",
+    "addressRegion": "UT",
+    "postalCode": "84120",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    "West Valley City UT",
+    "West Valley City UT",
+    "Salt Lake County UT",
+    "Murray UT",
+    "Kearns UT"
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "12:00",
+      "closes": "20:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "10:00",
+      "closes": "19:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Sunday",
+      "opens": "11:00",
+      "closes": "16:00"
+    }
+  ],
+  "founder": {
+    "@type": "Person",
+    "name": "Matt Voeltz",
+    "jobTitle": "Owner & Master Driller"
+  }
+}
+</script>
+
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <a href="index.html"><img src="assets/winners-mark-logo.png" width="200" height="200" loading="lazy" decoding="async" alt="Winners Mark bowling pro shop logo"></a>
+      <div class="brand-text">
+        <div class="brand-name">Winners Mark</div>
+        <div class="brand-sub">Bowling Pro Shop</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="services.html">Services</a>
+      <a href="leagues.html" class="active">Leagues</a>
+      <a href="guides/">Guides</a>
+      <a href="meet-matt.html">Meet Matt</a>
+      <a href="visit.html">Hours &amp; Location</a>
+      <a href="tel:18018086820" class="call-btn">Call (801) 808-6820</a>
+    </nav>
+  </div>
+</div>
+<section class="pagehero">
+  <div class="wrap">
+    <div class="eyebrow"><span class="dot"></span>Utah Bowling</div>
+    <h1>Find a league.<br><span class="accent">Find a team.</span></h1>
+    <p>Leagues around the Salt Lake valley &mdash; what night, what format, what it costs, and who to call. If you want in and you don't have a team, that is normal and it is fixable.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <div class="section-eyebrow">What this is</div>
+    <p style="max-width:720px; font-size:17px; line-height:1.7;">A plain list of bowling leagues around the valley, so you can see what runs on the night you are free and who to call about it. We are starting with the leagues we run and know firsthand, and adding houses as we confirm their details &mdash; <strong>we would rather list five leagues correctly than thirty from memory</strong>.</p>
+    <p style="max-width:720px; font-size:17px; line-height:1.7; margin-top:18px;">Run a league that should be here? <a href="tel:18018086820">Call the shop</a> and we will add it. There is no charge and you do not have to be a customer.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="section-eyebrow">Valley Lanes &middot; West Valley City</div>
+        <h2 class="display" style="margin:0;">3951 W 5400 S</h2>
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         TO ADD A LEAGUE: copy one whole <div class="service-card"> block
+         below and edit the text. Nothing else on the page needs changing.
+         Keep "Openings" honest - it is the main reason anyone calls.
+         =================================================================== -->
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-mark"></div>
+        <h3>Wednesday Late League</h3>
+        <p><strong>Wednesdays, 9:00 PM</strong> &middot; 12 weeks from January 20<br>
+        Three-bowler teams, non-sanctioned. Late night, so no fresh oil &mdash; it bowls friendlier than a house shot and it is a good first league if you have never been in one.</p>
+        <p style="margin-top:10px;"><strong>Openings:</strong> yes, teams and individual bowlers.<br>
+        <strong>Sign up:</strong> at Winners Mark, inside the centre.</p>
+        <span class="price">$20 per bowler, per week</span>
+      </div>
+
+    </div>
+
+    <p style="max-width:720px; font-size:16px; line-height:1.7; margin-top:26px; color:rgba(23,20,18,0.72);">
+      Valley Lanes runs other leagues through the week, including sanctioned ones. We are confirming nights and contacts with the front desk before listing them here rather than guessing. <a href="tel:18018086820">Call the shop</a> and we will tell you what is running now.
+    </p>
+  </div>
+</section>
+
+<section class="why">
+  <div class="why-inner">
+    <div>
+      <div class="section-eyebrow" style="color:var(--amber);">No team? No problem</div>
+      <h2>Looking<br>for a team?</h2>
+      <p style="margin-top:16px; color:rgba(250,246,236,0.6); font-size:15px; line-height:1.6;">Turning up on your own is the normal way into a league, not the awkward way. Call the shop with the night you are free and we will point you at something that fits.</p>
+      <div class="cta-row" style="margin-top:24px;">
+        <a href="tel:18018086820" class="btn btn-primary">Call (801) 808-6820</a>
+      </div>
+    </div>
+    <div class="why-list">
+      <div class="why-item"><div class="why-num">01</div><div><h4>You do not need a team</h4><p>Most leagues keep a list of bowlers who want placing, and most of them are short a body somewhere.</p></div></div>
+      <div class="why-item"><div class="why-num">02</div><div><h4>Subbing is the easy way in</h4><p>Go on a substitute list and bowl only when a team needs someone. No season commitment, and you find out whether you like league night before signing up for one.</p></div></div>
+      <div class="why-item"><div class="why-num">03</div><div><h4>No average required</h4><p>And no ball of your own either &mdash; plenty of people start on house equipment. <a href="guides/should-you-buy-your-own-bowling-ball.html" style="color:var(--amber);">Worth reading first</a> if you are thinking about buying one.</p></div></div>
+      <div class="why-item"><div class="why-num">04</div><div><h4>Tell us what you are after</h4><p>The night you are free and roughly how you bowl is enough for us to point you somewhere &mdash; including leagues at other houses.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="section-eyebrow">League secretaries</div>
+        <h2 class="display" style="margin:0;">Get your league listed</h2>
+      </div>
+    </div>
+    <p style="max-width:720px; font-size:17px; line-height:1.7;">Any house, any format, sanctioned or not. Call the shop with the night and time, the format, what it costs, whether you have openings, and who people should contact. We will put it up.</p>
+    <p style="max-width:720px; font-size:17px; line-height:1.7; color:rgba(23,20,18,0.72);">Listings are free and we do not list a league we have not confirmed with somebody who runs it. If your details change, tell us and we will change them &mdash; a wrong night on a directory is worse than no directory.</p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <div class="section-eyebrow">Common questions</div>
+    <div class="faq-item"><h3>Can you join a bowling league without a team?</h3><p>Yes, and it is common. Most leagues keep a list of bowlers looking to be placed and will put you with a team that is short. Many also run a substitute list, which lets you bowl occasionally without committing to a season.</p></div>
+    <div class="faq-item"><h3>Do you need your own ball to bowl in a league?</h3><p>No. Plenty of league bowlers start with house equipment. Most buy their own ball within the first season, mainly because a ball drilled to your hand is far easier to repeat than a rack ball you have to squeeze.</p></div>
+    <div class="faq-item"><h3>What does a bowling league cost?</h3><p>Fees are usually weekly and cover lineage &mdash; the cost of the games themselves &mdash; plus a prize fund. Sanctioned leagues add a yearly USBC membership. It varies by house and format, so check the individual league.</p></div>
+    <div class="faq-item"><h3>When do bowling leagues start?</h3><p>Most start in late summer for a winter season, with a second wave in early January. That said, leagues lose bowlers through the year and will often take someone mid-season, so it is always worth asking rather than waiting for the next start date.</p></div>
+    <div class="faq-item"><h3>What does non-sanctioned mean?</h3><p>A sanctioned league is registered with the USBC, which means averages are official, awards are recognised, and bowlers pay an annual membership. A non-sanctioned league skips that. It is cheaper and more casual; the scores just do not count for national awards.</p></div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="assets/winners-mark-logo.png" width="200" height="200" loading="lazy" decoding="async" alt="Winners Mark logo">
+      <div class="footer-brand-text"><b>Winners Mark</b><br>a dba of High Tech Bowling Pro Shop, LLC &mdash; inside Valley Lanes, West Valley City, UT</div>
+    </div>
+    <div class="footer-links">
+      <a href="services.html">Services</a>
+      <a href="leagues.html">Leagues</a>
+      <a href="guides/">Guides</a>
+      <a href="meet-matt.html">Meet Matt</a>
+      <a href="visit.html">Visit</a>
+      <a href="tel:18018086820">Call</a>
+    </div>
+  </div>
+  <div class="footer-links" style="margin-top:10px;"><a href="privacy.html">Privacy Policy</a> <a href="terms.html">Terms &amp; Conditions</a> <a href="sms-consent.html">Text Message Consent</a></div>
+      <div class="footer-note">&copy; 2026 Winners Mark &middot; 3951 W 5400 S, West Valley City, UT 84120 &middot; Inside Valley Lanes</div>
+</footer>
+</body>
+</html>

@@ -8,6 +8,10 @@
 - Services: custom drilling, resurfacing, grip fitting, ball fitting, equipment sales, league accounts
 - Owner & master driller: Matt Voeltz
 
+## Leagues
+
+- [Utah bowling leagues](https://winnersmarkbowling.com/leagues.html): directory of leagues around the Salt Lake valley by centre, with night, format, cost, openings and who to contact. Also covers joining a league without a team and bowling as a substitute.
+
 ## Guides
 
 - [Should you buy your own bowling ball?](https://winnersmarkbowling.com/guides/should-you-buy-your-own-bowling-ball.html): when a house ball is holding you back, why fit matters more than hook, and what a first ball costs.
